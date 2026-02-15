@@ -1,0 +1,33 @@
+Explain in detail about agile testing?
+Agile Testing is a software testing approach that follows the principles of Agile methodology, where testing is integrated continuously throughout the development lifecycle. 
+Unlike traditional models like Waterfall , testing is not a separate phase — it happens alongside development in short iterations called sprints.
+
+Agile Testing Methodologies:
+1. Test-Driven Development (TDD)
+2. Behavior Driven Development (BDD)
+3. Exploratory Testing
+4. Acceptance Test-Driven Development (ATDD)
+5. Extreme Programming (XP)
+6. Session-Based Testing
+7. Dynamic Software Development Method (DSDM)
+8. Crystal Methodologies
+
+Benefits of Agile Testing:
+Saves time
+Reduces documentation
+Enhances software productivity
+Higher efficiency
+Improve product quality
+
+Testers Role in Agile Ceremonies:
+SCRUM:
+Sprints: Short, repeatable cycles (1-4 weeks) during which a team works to complete a set amount of work.
+Roles: Clearly defined roles, including a Product Owner, a Scrum Master, and the development team.
+Events: Regular, structured meetings such as the Daily Scrum (a 15-minute daily stand-up), Sprint Planning,
+Sprint Review, and Sprint Retrospective.
+Artifacts: Tools like the product backlog and sprint backlog that provide transparency into the work
+
+KANBAN:
+Kanban is an agile methodology that visually manages workflow, limits work-in-progress, and improves
+efficiency. It works within the broader Agile philosophy by using a visual board to track tasks as cards
+moving through project stages
